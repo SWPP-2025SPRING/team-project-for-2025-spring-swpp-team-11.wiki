@@ -43,7 +43,7 @@
 > 🚧 *아직 개발 중이에요! 곧 만나요!*
 
 📷 예시 이미지  
-<img src="https://github.com/user-attachments/assets/PLACEHOLDER_FOR_MAP3_IMAGE" alt="Map3 Image" width="500"/>
+<img src="https://github.com/user-attachments/assets/9d7aacf5-bd0e-4640-9db8-05fc9821228a" alt="Map Preview" width="500"/>
 
 ---
 
