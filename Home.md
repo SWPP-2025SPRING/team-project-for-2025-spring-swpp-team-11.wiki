@@ -36,6 +36,5 @@
 ## 🔗 더 알아보기
 
 - 📘 [게임 상세 소개](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-11/wiki/%EA%B2%8C%EC%9E%84-%EC%86%8C%EA%B0%9C-%EB%B0%8F-%EA%B8%B0%ED%9A%8D)  
-- 👥 [팀 소개](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-11/wiki/team-intro)  
 - 🛠️ [개발 진행 상황](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-11/wiki/%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9)  
 - 💻 [Coding Conventions](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-11/wiki/coding-conventions)
