@@ -79,3 +79,5 @@ fix: 맵 전환 버그 수정
 ```
 
 ---
+
+[🏠 Home으로 돌아가기](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-11/wiki)
